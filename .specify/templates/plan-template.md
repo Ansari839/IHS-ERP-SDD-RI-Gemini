@@ -31,7 +31,25 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+### Core Principles
+- [ ] **Accuracy & Consistency:** Are all calculations documented and testable? Is the expected data mismatch rate 0%?
+- [ ] **Traceability:** Do all critical actions have audit logs with all required fields (`user_id`, `module`, `action`, `before_state`, `after_state`, `timestamp`, `ip_address`)?
+- [ ] **Security:** Is least privilege enforced? Are passwords hashed with bcrypt? Are there no plaintext secrets? Are tokens handled securely?
+- [ ] **User-Friendliness:** Does the feature align with the >95% user task completion goal?
+- [ ] **Testable Standards:** Are all requirements for this feature measurable and verifiable?
+
+### Quality Standards
+- [ ] **Data & Input Validation:** Is all input validated on both client and server? Is it impossible to bypass validation?
+- [ ] **Transactional Integrity:** Are all financial/inventory operations performed within ACID transactions?
+- [ ] **Log Immutability:** Are audit logs configured to be append-only and protected from deletion/modification?
+- [ ] **Standard Error Format:** Do all API error responses conform to the standard?
+- [ ] **Interface Standards:** Do all UI elements conform to the layout and styling rules?
+
+### Enforcement & Governance
+- [ ] **Mandatory Workflow:** Does this plan follow the `spec -> plan -> tasks` sequence?
+- [ ] **CI/CD Enforcement:** Will CI/CD checks be implemented for this feature's code?
+- [ ] **No Direct Database Access:** Does the implementation plan avoid any direct DB manipulation?
+- [ ] **Compliance Checklist:** Will the final PR for this feature include the constitution compliance checklist?
 
 ## Project Structure
 

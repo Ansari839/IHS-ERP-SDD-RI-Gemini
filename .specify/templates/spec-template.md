@@ -100,6 +100,18 @@
 - **[Entity 1]**: [What it represents, key attributes without implementation]
 - **[Entity 2]**: [What it represents, relationships to other entities]
 
+## Constitution Alignment *(mandatory)*
+
+*This section ensures that the feature specification aligns with the project's core principles as defined in the constitution (v1.1.0).*
+
+- **Accuracy & Consistency:** How will this feature ensure a 0% data mismatch rate with other modules? Are all new calculations documented and testable?
+- **Traceability:** What specific critical actions will be logged? Do the logs include all required fields (`user_id`, `module`, `action`, `before_state`, `after_state`, `timestamp`, `ip_address`)?
+- **Security:** How is the principle of least privilege applied? How does the feature handle passwords, tokens, or other secrets according to the constitution's requirements?
+- **Data & Input Validation:** What are the validation rules for all inputs? How is it guaranteed that validation cannot be bypassed?
+- **Transactional Integrity:** If the feature touches financial or inventory data, how are ACID transactions used?
+- **Interface Standards:** How does the UI for this feature conform to the established layout, spacing, and styling rules?
+- **Standard Error Format:** How will error responses from this feature's endpoints conform to the standard?
+
 ## Success Criteria *(mandatory)*
 
 <!--
